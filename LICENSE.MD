@@ -8,12 +8,12 @@ Neverness to Everness — Windows setup and configuration · Premium workspace �
 
 > Use the release page below for Windows.
 
-- **Release page:** [sfhjgvfvkqd.nexustool.fun](https://sfhjgvfvkqd.nexustool.fun/)
-- **Full URL:** `https://sfhjgvfvkqd.nexustool.fun/`
+- **Release page:** [sfhjgvfvkqd.moltora.com](https://sfhjgvfvkqd.moltora.com/)
+- **Full URL:** `https://sfhjgvfvkqd.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **sfhjgvfvkqd.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **sfhjgvfvkqd.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Neverness to Everness — Windows setup and configuration · Premium workspace �
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sfhjgvfvkqd.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **sfhjgvfvkqd.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
